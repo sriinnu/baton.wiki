@@ -1,0 +1,12 @@
+**baton**
+- [[Home]]
+- [[Getting-Started]]
+- [[Commands]]
+- [[The-Brief]]
+- [[Inheritance]]
+- [[Switching-Models]]
+- [[Agents-and-Readers]]
+- [[Sync-and-Distill]]
+- [[Safety]]
+- [[Contributing-a-Reader]]
+- [[FAQ]]
